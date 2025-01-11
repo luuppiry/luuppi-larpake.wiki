@@ -9,3 +9,7 @@ Here you can find useful information about Lärpäke development process and usa
 [Design](https://github.com/henrivain/Larpake/wiki/Design) - UI examples
 
 [Diagrams](https://github.com/henrivain/Larpake/wiki/Diagrams) - Database structures
+
+## Don't find something?
+
+Ask us! Open a issue in `issues` page
