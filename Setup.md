@@ -9,6 +9,8 @@ Download and install .NET 9 sdk: https://dotnet.microsoft.com/en-us/download
 ## 2. Set environment variables
 
 Add postgres to environment PATH variables, default path is "C:\Program Files\PostgreSQL\17\bin"
+![image](https://github.com/user-attachments/assets/1006c2c7-cc71-427b-8d2f-63748255af2f)
+
 
 ## 3. Create connection string
 
