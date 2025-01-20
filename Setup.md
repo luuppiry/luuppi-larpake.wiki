@@ -42,7 +42,7 @@ vi) Give permissions to created user (do this in dev only):
 GRANT ALL ON schema public TO dev;
 ```
 
-vii) Now we have following connection string
+vii) Now we have following connection string (Don't run this)
 ```ps
 Host=localhost; Port=5432; Database=larpake; Username=dev;Password=dev
 ```
