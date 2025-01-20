@@ -59,7 +59,7 @@ Change branch
 git checkout postgres
 ```
 
-Open MigrationsService project and creat file `MigrationsService\appsettings.Development.json`.
+Open MigrationsService project and create file `MigrationsService\appsettings.Development.json`.
 
 Paste configuration 
 ```json
