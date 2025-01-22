@@ -1,5 +1,61 @@
 # Development setup
 
+## Building and running LarpakeServer
+
+### 1. Create local dev database
+
+Complete all actions under title `Development setup` -> `Dev database and migrations`. You will download required development tools, create connection string and create all database tables in your postgres database server. 
+
+### Configure repository
+
+1) Clone repository
+```
+git clone https://github.com/henrivain/Larpake.git
+```
+
+2) Go to folder `LarpakeServer/`
+
+3) Create file `LarpakeServer/appsettings.Development.json`
+
+4) Fill file with following values
+
+Note that your connection string `ConnectionStrings.PostgreSQL` might look different if you created it differently from database setup intructions.
+
+```json
+{
+  "ConnectionStrings": {
+    "PostgreSQL": "Host=localhost; Port=5432; Database=larpake; Username=dev;Password=dev"
+  },
+  "Jwt": {
+    "Issuer": "https://id.larpake.luuppi.fi",
+    "Audience": "https://larpake.luuppi.fi",
+    "SecretKey": "ThisIsSecretDevelopmentKeyTheReleaseKeyShouldNotBeHere",
+    "RefreshTokenByteLength": 64,
+    "AccessTokenLifetimeMinutes": 60,
+    "RefreshTokenLifetimeDays": 30
+  }
+}
+```
+
+### Run
+
+1) Open terminal in `LarpakeServer` -folder and run command
+```
+dotnet run build --launch-profile https
+```
+
+2) View openapi page
+
+Server launches and should open in port `7267`. You can now view and make requests in openapi page `https://localhost:7267/openapi`. 
+
+### Other things
+
+![image](https://github.com/user-attachments/assets/2495ca8a-6709-49b6-9b4e-4b1ff1e15425)
+
+Calling the Api requires JWT bearer token, which can be retrieved from endpoint `/api/login` with a user id. After getting you JWT token, you can paste you access token in the authentication field (image above). If you do not have user id yet, you can create one (for development purposes) in `/api/sign-up` endpoint. (Note: created user doesn't have any permissions so you must promote permissions directly in database, if you cannot figure it out, open a new issue!)
+
+<br/>
+
 ## Dev database and migrations
 
 ### 1. Download tools
