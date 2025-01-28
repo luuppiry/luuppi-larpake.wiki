@@ -12,4 +12,4 @@ This is er diagram written in Chen notation representing needed Web API database
 
 This is sql diagram representing Web API database table structure 
 
-![SQLGraph](https://github.com/user-attachments/assets/8d63f33b-ec0d-47d7-a65a-d2cb31492e61)
+![SQLGraph](https://github.com/user-attachments/assets/fa03ac2f-f961-43bc-b9da-a197ffea5b24)
