@@ -20,7 +20,8 @@ Here are small tips on notation in this document
 
 ## Endpoints needed for development
 
-Here are listed some endpoints that are used for development purposes only and are changed later. 
+Here are listed some endpoints that are used for development 
+purposes only and are changed later. 
 
 ### `/api/authentication/sign-up`
 
@@ -48,12 +49,15 @@ Returns: { AccessToken, RefreshToken, RefreshTokenExpiresAt DateTime }
 
 ## Non-admin client endpoints
 
-Note that some request query/body values might not be included here, because they are not necessary.
+Note that some request query/body values might not be included here, 
+because they are not necessary.
 
 ### `/api/larpakkeet/own`
 
 ```txt
-Get all larpakkeet user is currently attending (user is in freshman group that points into larpake). Larpake sections are also returned.
+Get all larpakkeet user is currently attending 
+(user is in freshman group that points into larpake). 
+Larpake sections are also returned.
 
 Method: GET
 
@@ -115,7 +119,8 @@ Get (own) attendances.
 
 Method: GET
 
-Query: { Before DateTime?, After DateTime?, CompletedBefore DateTime?, CompletedAfter DateTime?, LarpakeEventId long?, IsCompleted bool? }
+Query: { Before DateTime?, After DateTime?, CompletedBefore DateTime?, 
+CompletedAfter DateTime?, LarpakeEventId long?, IsCompleted bool? }
 
 Notes:
 - Can filter by completion, time or both
@@ -159,11 +164,10 @@ Path: { signatureId Guid }
 ### `/api/sse/subscribe`
 
 ```
-Subscribe to completed event attendance updates send by server. Uses SSE (Server Sent Events) technology.
+Subscribe to completed event attendance updates send by server. 
+Uses SSE (Server Sent Events) technology.
 
 Method: GET
-
-Path: { eventId }
 ```
 
 ### `/api/openapi`
