@@ -6,7 +6,8 @@ These diagrams are only as a image here and the most up to date diagrams are sto
 
 This is er diagram written in Chen notation representing needed Web API database relation structure
 
-![SQLGraph](https://github.com/user-attachments/assets/9b800098-2fa7-46d8-a4d7-ab54814fd69e)
+
+![ERGraph](https://github.com/user-attachments/assets/88daf546-ebb6-4cac-a700-5964796f1610)
 
 
 ## SQL graph
