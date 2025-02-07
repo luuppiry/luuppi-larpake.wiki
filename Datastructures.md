@@ -12,7 +12,7 @@ At the bottom of the file you can find 4 `Roles` or permission combinations that
 Freshman = CommonRead | AttendEvent,
 
 Tutor = Freshman | CompleteAttendance | CreateSignature
-    | AddGroupMembers | CreateGroupEvent,
+    | AddGroupMembers | CreateGroupEvent | ReadAllData,
 
 Admin = Tutor | CreateGroup | CreateEvent | DeleteEvent
     | SeeHiddenMembers | EditAttendance | DeleteAttendance
