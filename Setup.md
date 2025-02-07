@@ -58,6 +58,8 @@ Calling the Api requires JWT bearer token, which can be retrieved from endpoint 
 
 ## Dev database and migrations
 
+Note that this tutorial only creates one do-all connection string that is fine for development, but for production, follow instructions in [Database Administration wiki](https://github.com/henrivain/Larpake/wiki/Database-Administration)
+
 ### 1. Download tools
 
 Download and install postgres: https://www.postgresql.org/download/windows/
