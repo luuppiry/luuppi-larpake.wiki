@@ -18,6 +18,10 @@ Tutor tiimin kanssa on keskusteltu tarvittavista ominaisuuksista. Weban (nettisi
 
 ### Ominaisuudet 
 
+Yleiset
+- Kirjautuminen luuppi.fi tileillä
+- Toimii luupin nettisivujen lisäosana
+
 Lärpäke
 - Luo useita lärpäkkeitä
 - Lärpäkkeiden alla alaotsikoita
@@ -26,6 +30,8 @@ Lärpäke
 Fuksiryhmä
 - Luo ryhmä
 - Liity ryhmään liittymislinkillä/QR-koodi/Admin lisää
+- Roolittaa käyttäjän joko kirjaajaksi (tutor) tai osallistujaksi (fuksi)
+- Piilotetut käyttäjät (esim hatoille tutor roolin lisäämiseksi)
 
 Tapahtumat
 - Luo tapahtuma, joka näkyy lärpäkkessä 
