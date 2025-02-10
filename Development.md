@@ -21,11 +21,13 @@ Tutor tiimin kanssa on keskusteltu tarvittavista ominaisuuksista. Weban (nettisi
 Yleiset
 - Kirjautuminen luuppi.fi tileillä
 - Toimii luupin nettisivujen lisäosana
+- Tutor Lärpäke mahdollinen toteuttaa samalla järjestelmällä
+- Tukee kieliä, suomi/englanti
 
 Lärpäke
-- Luo useita lärpäkkeitä
-- Lärpäkkeiden alla alaotsikoita
-- Alaotsikoiden alla tapahtumia
+- Luo useita lärpäkkeitä (esim eri vuosille)
+- Lärpäkkeiden jakaantuu osioihin (esim 2024 Tanpereella, Pii-klubilla tapahtuu...)
+- Alaotsikoiden alla tapahtumia (esim 2024 Tek-info, keskusta-excu, ratikka-ajelu)
 
 Fuksiryhmä
 - Luo ryhmä
