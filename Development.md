@@ -57,8 +57,9 @@ Statistiikka
 
 ### Tulevaisuuden Ominaisuudet
 
+- Liity ryhmään heti tilin luomisessa (Weba)
 - Luo fuksiryhmäkohtaisia tapahtumia
-
+- Lärpäkkeen palauttamiseksi pitää etsiä hato, joka "palauttaa" Lärpäkkeen jonka jälkeen muokkaus estetään
 
 ## Muuta
 
