@@ -2,9 +2,11 @@
 
 This page lists most significant API endpoints for LarpakeServer web API. Note that data might not be kept up-to-date all the time, so please check correct object signatures and endpoint paths from `openapi` -page or from the code.
 
-### About events
+### About events 
 
-- LarpakeEvent means task that gains Lärpäke points.
+_This was before name change_
+
+- Larpake~Event~Task means task that gains Lärpäke points.
 - OrganizationEvent means event that might not give you Lärpäke points and is same as event in Luuppi.fi website. This is more specific place and time event than LarpakeEvent
 
 ### About notation
@@ -67,10 +69,10 @@ Notes:
 - minimize=true can be used to hide larpake sections from query, only larpake object is retrieved
 ```
 
-### `/api/larpake-events`
+### `/api/larpake-tasks`
 
 ```
-Get larpake events.
+Get larpake tasks.
 
 Method: GET
 
@@ -78,10 +80,10 @@ Query: { GroupId long?, SectionId long?, LarpakeId long?, IsCancelled bool? }
 
 Notes:
 - You can filter by any query value, but most of the time only one is needed
-- IsCancelled filters events that are cancelled (soft deleted)
+- IsCancelled filters tasks that are cancelled (soft deleted)
 ```
 
-### `/api/larpake-events/{eventId}/attendance-opportunies`
+### `/api/larpake-tasks/{taskId}/attendance-opportunies`
 
 ```
 Get organization event id associated with specific larpake event.
@@ -120,21 +122,21 @@ Get (own) attendances.
 Method: GET
 
 Query: { Before DateTime?, After DateTime?, CompletedBefore DateTime?, 
-CompletedAfter DateTime?, LarpakeEventId long?, IsCompleted bool? }
+CompletedAfter DateTime?, LarpakeTaskId long?, IsCompleted bool? }
 
 Notes:
 - Can filter by completion, time or both
 - If no admin permissions, user can only access own attendances
 ```
 
-### `/api/attendances/{eventId}`
+### `/api/attendances/{taskId}`
 
 ```
 Get attendance key for qr-code generation.
 
 Method: POST
 
-Path: { eventId long }
+Path: { taskId long }
 ```
 
 ### `/api/groups/own`
