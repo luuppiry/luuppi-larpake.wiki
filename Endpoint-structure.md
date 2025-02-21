@@ -139,6 +139,14 @@ Method: POST
 Path: { taskId long }
 ```
 
+### `/api/users/{userId}/reduced`
+
+```
+Get public user infomation like username
+
+Method GET
+```
+
 ### `/api/groups/own`
 
 ```
