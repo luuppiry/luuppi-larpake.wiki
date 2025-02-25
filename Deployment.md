@@ -157,14 +157,19 @@ This step runs the main WEB API. Step is defined in `api.Dockerfile`.
 
 [any] Value for jwt audience for tokens issued from LarpakeServer. This can be any value, but something like `larpake.luuppi.fi` or similar are adviced.
 
+## Other
 
-## Notations Explanations
+- Default runs on: linux/x64
+- Networks: Server internal `weba-network`
+- Postgres data location: `/var/lib/postgresql/data/`
+- Postgres ports: (5432 default, 5501 rerouted)
+- LarpakeServer ports: (8080 default, 5502 rerouted)
+- Docker script file: `./docker-compose.yml`
+- Docker command: `docker compose up` (whilst Docker (desktop) is running)
 
-\* [any] = you can choose this value yourself
 
-** [parsed] = created with already in use data
+Configuration: `.env` file but also `appsettings.json` with LarpakeServer and MigrationsService (inside those folders) 
 
-*** [obtained] = value must be obtained outside this environment like api keys or other cross application variables. These values are not chosen by user, but are still configured as any other variable.
 
 ## Common templates
 
@@ -181,4 +186,12 @@ Common dapper connection string template based on values used in this `docker-co
 - Database = Name of database inside postgres, create-db.sh uses value `larpake` and it should be used here too. Note that POSTGRES_NAME is not the same value as this.
 - Username = Username of the created postgres user that the connection will have access to. Possible options here are `migrations_user` and `api_user`.
 - Password = Password of said user. Possible options are value of variables `PG_API_CLIENT_PASSWORD` or `PG_API_MIGRATIONS_PASSWORD` and should be paired with username above. Note that this value should be inside singular quotes `''` or the operation fails.
+
+## Notations Explanations
+
+\* [any] = you can choose this value yourself
+
+** [parsed] = created with already in use data
+
+*** [obtained] = value must be obtained outside this environment like api keys or other cross application variables. These values are not chosen by user, but are still configured as any other variable.
 
