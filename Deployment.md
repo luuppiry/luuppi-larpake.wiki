@@ -99,6 +99,8 @@ Same as last step
 
 [any] Password for database user `api_user` (created by `create-db.sh`). This user has access to data in tables but no table modification permissions. Used by `LarpakeServer` connection string. Should be unguessable and kept secret.
 
+<br/>
+
 ### 3) RUN MIGRATIONS 
 
 STEP: `larpake_migrations_production`
@@ -113,7 +115,7 @@ This step runs available database migrations like table changes and such. Step i
 
 [parsed]** Connection string for migrations service app. Connection string needs permission to run migrations. See in the bottom of this document `Common templates -> Connection string`. Use `api_client` and its password.
 
-
+<br/>
 
 ### 4) RUN SERVER
 
