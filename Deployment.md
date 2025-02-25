@@ -166,9 +166,7 @@ This step runs the main WEB API. Step is defined in `api.Dockerfile`.
 - LarpakeServer ports: (8080 default, 5502 rerouted)
 - Docker script file: `./docker-compose.yml`
 - Docker command: `docker compose up` (whilst Docker (desktop) is running)
-
-
-Configuration: `.env` file but also `appsettings.json` with LarpakeServer and MigrationsService (inside those folders) 
+- Configuration: `.env` file (but also `appsettings.json` with LarpakeServer and MigrationsService (inside those folders). These should be okay with default repo configuration. Providing .env file should be all needed by the pipeline)
 
 
 ## Common templates
