@@ -11,7 +11,7 @@ On terminal run
 docker network create weba-network
 ```
 
-### 3) Configure you `.env``
+### 3) Configure you `dev.env``
 
 Follow instructions down below
 
@@ -36,9 +36,9 @@ If this command does not work, try `docker compose -f docker-compose-dev.yml up 
 
 <br/>
 
-## .env config
+## `dev.env` config
 
-Fill values for all variables in the .env file in repository root folder
+Fill values for all variables in the dev.env`` file in repository root folder
 
 Notes:
 Change values inside <brackets> to your own values. Same tag inside <brackets> means same value.
