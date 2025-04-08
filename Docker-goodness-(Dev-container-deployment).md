@@ -11,7 +11,7 @@ On terminal run
 docker network create weba-network
 ```
 
-### 3) Configure you `dev.env``
+### 3) Configure you `dev.env`
 
 Follow instructions down below
 
