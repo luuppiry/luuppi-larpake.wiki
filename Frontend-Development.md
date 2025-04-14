@@ -1,6 +1,6 @@
 # Running front-end
 
-## Launch API server
+## 1) Launch API server
 
 Either use
 
@@ -8,7 +8,7 @@ Either use
 
 [Manually Run API](https://github.com/luuppiry/luuppi-larpake/wiki/API-Setup)
 
-## Configure `.env`
+## 2) Configure `.env`
 
 In the Frontend folder create file `.env`
 
@@ -30,7 +30,7 @@ VITE_ENTRA_REDIRECT_URL = http://localhost:3000/fi/index.html
 VITE_API_BASE_URL = http://localhost:5502/
 ```
 
-## Run vite server
+## 3) Run vite server
 
 In Frontend folder run 
 ```
