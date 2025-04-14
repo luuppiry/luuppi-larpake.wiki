@@ -12,6 +12,7 @@ Either use
 
 In the Frontend folder create file `.env`
 
+```
 VITE_ENTRA_CLIENT_ID = 6b19d245-0286-43a2-8481-98db51a8e777
 VITE_ENTRA_TEDANT_ID = e066975d-a520-4d16-bc9e-861a5ed8ded7
 VITE_ENTRA_SERVER = luuppiweba
@@ -39,3 +40,27 @@ npm run dev
 ## Go to localhost:3000
 
 Frontend should now be open at [http://localhost:3000/fi/index.html](http://localhost:3000/fi/index.html)
+
+<br/>
+
+### Tip: 
+
+- Download vite vscode extension 
+- create Frontend/.vscode/launch.json
+- copy paste following
+- after `npm run dev` press F5 to launch the app and debug
+
+```
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "chrome",
+            "request": "launch",
+            "name": "Chrome Localhost vite",
+            "url": "http://localhost:3000/index.html",
+            "webRoot": "${workspaceFolder}",
+        }
+    ]   
+}
+```
