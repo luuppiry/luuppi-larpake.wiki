@@ -50,6 +50,7 @@ Frontend should now be open at [http://localhost:3000/fi/index.html](http://loca
 - copy paste following
 - after `npm run dev` press F5 to launch the app and debug
 
+launch.json
 ```
 {
     "version": "0.2.0",
