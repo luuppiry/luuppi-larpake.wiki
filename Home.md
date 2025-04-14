@@ -25,8 +25,6 @@ API documentation at [https://larpake.luuppi.fi/openapi](https://larpake.luuppi.
 
 [Production deployment](https://github.com/luuppiry/luuppi-larpake/wiki/Deployment)
 
-
-
 ## Design
 
 [Database diagrams](https://github.com/luuppiry/luuppi-larpake/wiki/Diagrams)
@@ -35,28 +33,14 @@ API documentation at [https://larpake.luuppi.fi/openapi](https://larpake.luuppi.
 
 [Event completion command flow](https://github.com/luuppiry/luuppi-larpake/wiki/Command-Flows)
 
+[UI Design](https://github.com/henrivain/Larpake/wiki/Design)
+
 ## Other stuff
 
 [Pull Luuppi Docker images](https://github.com/luuppiry/luuppi-larpake/wiki/Luuppi-Docker-Images)
 
 [Datagrip SSH](https://github.com/luuppiry/luuppi-larpake/wiki/Datagrip-SSH)
 
-
-
-
-
-
-
-
-[Project Setup](https://github.com/henrivain/Larpake/wiki/Setup) - How to run the project locally
-
-[Design](https://github.com/henrivain/Larpake/wiki/Design) - UI examples
-
-[Diagrams](https://github.com/henrivain/Larpake/wiki/Diagrams) - Database structures
-
-[Command Flows](https://github.com/henrivain/Larpake/wiki/Command-Flows) - How something should work in theory
-
-[DataStructures](https://github.com/henrivain/Larpake/wiki/Datastructures) - Some notable data structures that LarpakeServer developer should know
 
 ## Don't find something?
 
