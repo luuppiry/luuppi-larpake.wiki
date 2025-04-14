@@ -123,9 +123,9 @@ STEP: `larpake_api_production`
 
 DEPENDS ON: `larpake_migrations_production` with status `service_completed_successfully`
 
-USES: ASP.NET and .NET Containers
+USES: ASP.NET, .NET and Node Containers
 
-This step runs the main WEB API. Step is defined in `api.Dockerfile`. 
+This step compiles vite frontend and then runs the main WEB API. Step is defined in `api.Dockerfile`. 
 
 `ENTRA_CLIENT_ID`
 
