@@ -25,6 +25,10 @@ API documentation at [https://larpake.luuppi.fi/openapi](https://larpake.luuppi.
 
 [Production deployment](https://github.com/luuppiry/luuppi-larpake/wiki/Deployment)
 
+## Administration
+
+[User Permissions](https://github.com/luuppiry/luuppi-larpake/wiki/Administration-%E2%80%90-Permissions)
+
 ## Design
 
 [Database diagrams](https://github.com/luuppiry/luuppi-larpake/wiki/Diagrams)
