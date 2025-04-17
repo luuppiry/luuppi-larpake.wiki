@@ -1,1 +1,1 @@
-![Produktion system](https://github.com/user-attachments/assets/7168170c-1c23-4949-925e-ec0c1770976f)
+![Produktion system (1)](https://github.com/user-attachments/assets/94536f32-1996-49cc-a25c-12ca2b494b53)
