@@ -31,6 +31,8 @@ API documentation at [https://larpake.luuppi.fi/openapi](https://larpake.luuppi.
 
 ## Design
 
+[Production System](https://github.com/luuppiry/luuppi-larpake/wiki/Production-System)
+
 [Database diagrams](https://github.com/luuppiry/luuppi-larpake/wiki/Diagrams)
 
 [Datastructures](https://github.com/luuppiry/luuppi-larpake/wiki/Datastructures) (nice to know)
