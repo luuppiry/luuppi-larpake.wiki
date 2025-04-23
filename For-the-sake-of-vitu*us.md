@@ -60,3 +60,13 @@ HttpContext.Response.Cookies.Delete(RefreshTokenCookieName);
 ```
 
 Overwriting does work as in section 1)
+```
+   HttpContext.Response.Cookies.Append(RefreshTokenCookieName, string.Empty, //tokens.RefreshToken,
+          new CookieOptions
+          {
+              Expires = DateTime.UtcNow.AddSeconds(10),
+              Secure = true,
+              HttpOnly = true,
+              SameSite = SameSiteMode.None    // TODO: Change to Strict in production
+          });
+```
