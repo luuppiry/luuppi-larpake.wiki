@@ -50,4 +50,13 @@ This does work
         });
 ```
 
-## 3) 
+## 3) Delete Cookies does not work
+
+I don't know why, but Delete() on cookies does not work
+
+This does not work
+```
+HttpContext.Response.Cookies.Delete(RefreshTokenCookieName);
+```
+
+Overwriting does work as in section 1)
